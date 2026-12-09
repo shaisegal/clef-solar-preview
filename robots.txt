@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Indexing is disabled by robots meta tags on each page.
